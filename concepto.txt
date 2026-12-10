@@ -1,0 +1,28 @@
+NEXORA TECH STORE – INF460
+
+ABRIR SIN NODE.JS:
+1. Extrae el ZIP.
+2. Abre la carpeta NEXORA_V2.
+3. Haz doble clic en index.html.
+4. Pulsa las opciones del menú: cada página complementaria abre en una pestaña nueva.
+
+PÁGINAS:
+index.html: principal.
+catalogo.html: 12 modelos de celulares.
+ofertas.html: promociones de demostración.
+galeria.html: galería temática.
+nosotros.html: información, ubicación y formulario.
+api.html: consulta a DummyJSON para obtener smartphones.
+
+API:
+Endpoint: https://dummyjson.com/products/category/smartphones?limit=30
+Documentación: https://dummyjson.com/docs/products
+La API contiene datos de ejemplo. Precios, stock y calificaciones no son cotizaciones ni inventario real de NEXORA.
+
+IMPORTANTE:
+Esta versión HTML/CSS/JavaScript permite abrir la demostración sin instalar Node.js.
+La carpeta react-source conserva el proyecto React + TypeScript original para cumplir el requisito académico.
+
+ACTUALIZACIÓN V3:
+- Se quitó el pie de página con el texto 'Sitio académico demostrativo...'.
+- El catálogo incluye fotografías ilustrativas de smartphones por marca. Las fotos se cargan desde sitios externos y requieren internet.
